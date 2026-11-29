@@ -1,6 +1,6 @@
 Specified year (2026), specified month (11)
 Total Tracks Unique Artists Unique albums Unique Tracks
-     366            32            34           231
+     367            32            34           232
  1: (42) - Phoebe Bridgers
 
 
@@ -42,10 +42,9 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 15: ( 7) - Nick Heyward
 16: ( 7) - Orange Juice
 17: ( 7) - Robert Forster
-
-18: ( 5) - David Bowie
-19: ( 5) - Edwyn Collins
-20: ( 5) - Lucinda Williams
+18: ( 6) - Lucinda Williams
+19: ( 5) - David Bowie
+20: ( 5) - Edwyn Collins
 21: ( 5) - Suzanne Vega
 22: ( 5) - The Belair Lip Bombs
 23: ( 5) - The Waterboys
