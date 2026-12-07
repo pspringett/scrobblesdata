@@ -1,6 +1,6 @@
 Specified year (2026)
 Total Tracks Unique Artists Unique albums Unique Tracks
-    3812           111           180          1625
+    3814           111           180          1625
   1: (181) - Creedence Clearwater Revival
 
 
@@ -188,8 +188,7 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  62: ( 18) - Prefab Sprout
  63: ( 17) - Edwyn Collins
 
-
- 64: ( 14) - Fontaines D.c.
+ 64: ( 15) - Fontaines D.c.
  65: ( 14) - Talking Heads
  66: ( 14) - The Beatles
  67: ( 13) - Devine & Statton
@@ -226,11 +225,11 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  97: (  3) - The Linda Lindas
  98: (  3) - The Mavericks
  99: (  3) - Tift Merritt, Sam Beam
-100: (  2) - The Carpenters
-101: (  2) - Tom Robinson
-102: (  1) - Bruce Springsteen
-103: (  1) - Dr Feelgood
-104: (  1) - Fontaines D.c., Rosalía
+100: (  2) - Fontaines D.c., Rosalía
+101: (  2) - The Carpenters
+102: (  2) - Tom Robinson
+103: (  1) - Bruce Springsteen
+104: (  1) - Dr Feelgood
 105: (  1) - Heaven 17
 106: (  1) - Marc Bolan & T. Rex
 107: (  1) - The Assembly
