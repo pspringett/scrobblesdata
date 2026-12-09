@@ -1,6 +1,6 @@
 Specified year (2026)
 Total Tracks Unique Artists Unique albums Unique Tracks
-    3832           111           181          1635
+    3837           112           182          1638
   1: (181) - Creedence Clearwater Revival
 
 
@@ -80,9 +80,10 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 
 
 
-  5: (102) - Wolf Alice
+  5: (102) - The Fall
+  6: (102) - Wolf Alice
 
-  6: (100) - The Fall
+
   7: ( 99) - David Bowie
   8: ( 99) - Lime Garden
   9: ( 98) - Haircut 100
@@ -223,19 +224,20 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  93: (  5) - Wet Leg
  94: (  4) - Altered Images
  95: (  4) - Freakwater
- 96: (  3) - Patti Smith
- 97: (  3) - Searows
- 98: (  3) - The Linda Lindas
- 99: (  3) - The Mavericks
-100: (  3) - Tift Merritt, Sam Beam
-101: (  2) - Fontaines D.c., Rosalía
-102: (  2) - The Carpenters
-103: (  2) - Tom Robinson
-104: (  1) - Bruce Springsteen
-105: (  1) - Dr Feelgood
-106: (  1) - Heaven 17
-107: (  1) - Marc Bolan & T. Rex
-108: (  1) - The Assembly
-109: (  1) - The Massed Carnaby Street John Cooper Clarkes
-110: (  1) - The Schwa
-111: (  1) - Tom Tom Club
+ 96: (  3) - Lowlife
+ 97: (  3) - Patti Smith
+ 98: (  3) - Searows
+ 99: (  3) - The Linda Lindas
+100: (  3) - The Mavericks
+101: (  3) - Tift Merritt, Sam Beam
+102: (  2) - Fontaines D.c., Rosalía
+103: (  2) - The Carpenters
+104: (  2) - Tom Robinson
+105: (  1) - Bruce Springsteen
+106: (  1) - Dr Feelgood
+107: (  1) - Heaven 17
+108: (  1) - Marc Bolan & T. Rex
+109: (  1) - The Assembly
+110: (  1) - The Massed Carnaby Street John Cooper Clarkes
+111: (  1) - The Schwa
+112: (  1) - Tom Tom Club
