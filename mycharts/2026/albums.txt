@@ -1,6 +1,6 @@
 Specified year (2026)
 Total Tracks Unique Artists Unique albums Unique Tracks
-    3819           110           180          1625
+    3832           111           181          1635
   1: (87) - Lost Weekend - Phoebe Bridgers
 
   2: (85) - Maybe Not Tonight - Lime Garden
@@ -74,11 +74,10 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  41: (30) * Electric Warrior - T. Rex
  42: (30) - Pygmalion - Slowdive
  43: (29) - The Resurrection Game - Emma Swift
+ 44: (28) - Carnaval De Luz - U2
 
-
- 44: (26) - Bob Dylan - Bob Dylan
- 45: (25) - 16 Lovers Lane - The Go-Betweens
- 46: (25) - Carnaval De Luz - U2
+ 45: (26) - Bob Dylan - Bob Dylan
+ 46: (25) - 16 Lovers Lane - The Go-Betweens
  47: (25) - Pelican West Plus - Haircut 100
  48: (25) * Tales Of Light And Darkness - Angie Palmer
  49: (25) - Western Pleasure - Chaparelle
@@ -160,61 +159,62 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 123: (10) - The Complete Matrix Tapes #1 - The Velvet Underground
 124: (10) - The Future Is Our Way Out - Brigitte Calls Me Baby
 125: (10) - The Rise And Fall Of Ziggy Stardust And The Spiders From Mars - David Bowie
-126: ( 9) - 2-4-6-8 Motorway: Best Of - Tom Robinson Band
-127: ( 9) * I Speak Because I Can - Laura Marling
-128: ( 9) - Love Not Money - Everything But the Girl
-129: ( 9) - Saturns Pattern - Paul Weller
-130: ( 9) * Various Positions - Leonard Cohen
-131: ( 8) - Flesh And Blood - Roxy Music
-132: ( 8) - Tangled - Nick Heyward
-133: ( 7) - Easy Pieces - Lloyd Cole
-134: ( 7) - Home Recordings - Emma Swift
-135: ( 7) - Just For A Day - Slowdive
-136: ( 7) - Room To Live - The Fall
-137: ( 7) - Stitch Of The World - Tift Merritt
-138: ( 7) - Substance 1987 - New Order
-139: ( 7) * Texas Fever - Orange Juice
-140: ( 7) - Time And Patience - Tift Merritt
-141: ( 6) - Grotesque (After The Gramme) - The Fall
-142: ( 6) - Low - David Bowie
-143: ( 6) - Red Rust September - Eyeless in Gaza
-144: ( 6) * The Trinity Session - Cowboy Junkies
-145: ( 6) - Waves - Newdad
-146: ( 5) - Elevation Days - Edwyn Collins
-147: ( 5) - Ghost - Mercy Girl
-148: ( 5) - House For Sale - It’S Immaterial
-149: ( 5) - Mercy Girl Singles - Mercy Girl
-150: ( 5) - Moisturizer - Wet Leg
-151: ( 5) - Odessey And Oracle (Mono Remastered) - The Zombies
-152: ( 5) * Station To Station - David Bowie
-153: ( 5) - This is the Sea - The Waterboys
-154: ( 5) - Your Day Will Come - Chanel Beads
-155: ( 4) * Happy Birthday - Altered Images
-156: ( 4) - Scheherazade - Freakwater
-157: ( 4) - Sons And Fascination/Sister Feelings Call - Simple Minds
-158: ( 4) - The Complete Matrix Tapes - The Velvet Underground
-159: ( 3) - Country Life - Roxy Music
-160: ( 3) - Death In The Business Of Whaling - Searows
-161: ( 3) - Everything's Gone Green (2019 Remaster) - New Order
-162: ( 3) - Gotta Get Out - The Linda Lindas
-163: ( 3) - Horses - Patti Smith
-164: ( 3) - Junk Culture - Orchestral Manoeuvres in the Dark
-165: ( 3) * Orchestral Manoeuvres In The Dark - Orchestral Manoeuvres in the Dark
-166: ( 3) - Stitch Of The World - Tift Merritt, Sam Beam
-167: ( 3) - Trampoline (Expanded Edition) - The Mavericks
-168: ( 2) - Dopamine Chamber - Fontaines D.c., Rosalía
-169: ( 2) - Dragnet - The Fall
-170: ( 2) - Gold - Greatest Hits - The Carpenters
-171: ( 2) - Singles 1965-1967 - The Rolling Stones
-172: ( 2) - War Baby - Hope & Glory - Tom Robinson
-173: ( 1) - Bowie At The Beeb - David Bowie
-174: ( 1) - Golden Age - Heaven 17
-175: ( 1) - Gotta Get Away - The Schwa
-176: ( 1) - Never Never - The Assembly
-177: ( 1) - Nme/Rough Trade C81 - The Massed Carnaby Street John Cooper Clarkes
-178: ( 1) - Private Practice - Dr Feelgood
-179: ( 1) - Slumber Party - Brigitte Calls Me Baby
-180: ( 1) - Stop Making Sense - Tom Tom Club
-181: ( 1) - Streets Of Minneapolis - Bruce Springsteen
-182: ( 1) - The Collection - Marc Bolan & T. Rex
-183: ( 1) - Young And Dumb - Everything But the Girl
+126: (10) - Treasure - Cocteau Twins
+127: ( 9) - 2-4-6-8 Motorway: Best Of - Tom Robinson Band
+128: ( 9) * I Speak Because I Can - Laura Marling
+129: ( 9) - Love Not Money - Everything But the Girl
+130: ( 9) - Saturns Pattern - Paul Weller
+131: ( 9) * Various Positions - Leonard Cohen
+132: ( 8) - Flesh And Blood - Roxy Music
+133: ( 8) - Tangled - Nick Heyward
+134: ( 7) - Easy Pieces - Lloyd Cole
+135: ( 7) - Home Recordings - Emma Swift
+136: ( 7) - Just For A Day - Slowdive
+137: ( 7) - Room To Live - The Fall
+138: ( 7) - Stitch Of The World - Tift Merritt
+139: ( 7) - Substance 1987 - New Order
+140: ( 7) * Texas Fever - Orange Juice
+141: ( 7) - Time And Patience - Tift Merritt
+142: ( 6) - Grotesque (After The Gramme) - The Fall
+143: ( 6) - Low - David Bowie
+144: ( 6) - Red Rust September - Eyeless in Gaza
+145: ( 6) * The Trinity Session - Cowboy Junkies
+146: ( 6) - Waves - Newdad
+147: ( 5) - Elevation Days - Edwyn Collins
+148: ( 5) - Ghost - Mercy Girl
+149: ( 5) - House For Sale - It’S Immaterial
+150: ( 5) - Mercy Girl Singles - Mercy Girl
+151: ( 5) - Moisturizer - Wet Leg
+152: ( 5) - Odessey And Oracle (Mono Remastered) - The Zombies
+153: ( 5) * Station To Station - David Bowie
+154: ( 5) - This is the Sea - The Waterboys
+155: ( 5) - Your Day Will Come - Chanel Beads
+156: ( 4) * Happy Birthday - Altered Images
+157: ( 4) - Scheherazade - Freakwater
+158: ( 4) - Sons And Fascination/Sister Feelings Call - Simple Minds
+159: ( 4) - The Complete Matrix Tapes - The Velvet Underground
+160: ( 3) - Country Life - Roxy Music
+161: ( 3) - Death In The Business Of Whaling - Searows
+162: ( 3) - Everything's Gone Green (2019 Remaster) - New Order
+163: ( 3) - Gotta Get Out - The Linda Lindas
+164: ( 3) - Horses - Patti Smith
+165: ( 3) - Junk Culture - Orchestral Manoeuvres in the Dark
+166: ( 3) * Orchestral Manoeuvres In The Dark - Orchestral Manoeuvres in the Dark
+167: ( 3) - Stitch Of The World - Tift Merritt, Sam Beam
+168: ( 3) - Trampoline (Expanded Edition) - The Mavericks
+169: ( 2) - Dopamine Chamber - Fontaines D.c., Rosalía
+170: ( 2) - Dragnet - The Fall
+171: ( 2) - Gold - Greatest Hits - The Carpenters
+172: ( 2) - Singles 1965-1967 - The Rolling Stones
+173: ( 2) - War Baby - Hope & Glory - Tom Robinson
+174: ( 1) - Bowie At The Beeb - David Bowie
+175: ( 1) - Golden Age - Heaven 17
+176: ( 1) - Gotta Get Away - The Schwa
+177: ( 1) - Never Never - The Assembly
+178: ( 1) - Nme/Rough Trade C81 - The Massed Carnaby Street John Cooper Clarkes
+179: ( 1) - Private Practice - Dr Feelgood
+180: ( 1) - Slumber Party - Brigitte Calls Me Baby
+181: ( 1) - Stop Making Sense - Tom Tom Club
+182: ( 1) - Streets Of Minneapolis - Bruce Springsteen
+183: ( 1) - The Collection - Marc Bolan & T. Rex
+184: ( 1) - Young And Dumb - Everything But the Girl
