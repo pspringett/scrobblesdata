@@ -1,6 +1,6 @@
 Specified year (2026), specified month (12)
 Total Tracks Unique Artists Unique albums Unique Tracks
-     157            12            12            99
+     163            12            12           103
  1: (34) - U2
 
 
@@ -9,9 +9,9 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 
 
 
+ 2: (26) - The Fall
 
 
- 2: (24) - The Fall
 
 
  3: (21) - Hayden
@@ -24,10 +24,11 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 
 
  6: (12) - Cocteau Twins
+ 7: (12) - English Teacher
 
 
 
- 7: ( 8) - English Teacher
+
 
  8: ( 6) - Echo & the Bunnymen
  9: ( 6) - Orchestral Manoeuvres in the Dark
