@@ -1,7 +1,10 @@
 Specified year (2026), specified month (12)
 Total Tracks Unique Artists Unique albums Unique Tracks
-     186            15            15           113
- 1: (36) - U2
+     192            15            15           114
+ 1: (39) - U2
+
+
+
 
 
 
@@ -13,11 +16,10 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  2: (27) - The Fall
 
 
+ 3: (24) - Lowlife
+ 4: (23) - Fontaines D.C.
 
- 3: (23) - Fontaines D.C.
-
- 4: (21) - Hayden
- 5: (21) - Lowlife
+ 5: (21) - Hayden
 
 
 
