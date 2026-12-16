@@ -1,6 +1,6 @@
 Specified year (2026)
 Total Tracks Unique Artists Unique albums Unique Tracks
-    3921           111           182          1655
+    3925           111           182          1655
   1: (87) - Long Time Caller, First Time Listener - Vegas Water Taxi
   2: (87) - Lost Weekend - Phoebe Bridgers
   3: (86) - It Goes On - Westside Cowboy
@@ -15,9 +15,9 @@ Total Tracks Unique Artists Unique albums Unique Tracks
   8: (77) - Altar - Newdad
   9: (77) - World's Gone Wrong - Lucinda Williams
  10: (76) - Sunlight Echoes - Whitelands
+ 11: (75) - Boxing The Compass - Haircut 100
 
 
- 11: (73) - Boxing The Compass - Haircut 100
  12: (72) - A Duck's Water Off My Back - Champion Trees
  13: (71) - These Frightening Machines - Katherine Priddy
 
@@ -92,12 +92,13 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  55: (23) - Dopamine Chamber - Fontaines D.C.
  56: (22) - A Beard Of Stars - T. Rex
  57: (21) - Blue Weekend - Wolf Alice
- 58: (21) - The Recent Past - Hayden
- 59: (20) - New Gold Dream - Simple Minds
- 60: (20) - Nowhere - Ride
- 61: (20) * Ocean Rain - Echo & the Bunnymen
- 62: (20) - This Year's Model (2021 Remaster / Deluxe) - Elvis Costello
- 63: (19) - Permanent Sleep/Rain (Re-Mastered) - Lowlife
+ 58: (21) - Permanent Sleep/Rain (Re-Mastered) - Lowlife
+ 59: (21) - The Recent Past - Hayden
+ 60: (20) - New Gold Dream - Simple Minds
+ 61: (20) - Nowhere - Ride
+ 62: (20) * Ocean Rain - Echo & the Bunnymen
+ 63: (20) - This Year's Model (2021 Remaster / Deluxe) - Elvis Costello
+
  64: (18) - Echo & The Bunnymen - Echo & the Bunnymen
  65: (18) * Jordan: The Comeback - Prefab Sprout
  66: (17) - Emma Swift Singles 2026 - Emma Swift
