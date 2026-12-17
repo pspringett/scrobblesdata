@@ -1,6 +1,6 @@
 All time
 Total Tracks Unique Artists Unique albums Unique Tracks
-   73336          1312          1983         13961
+   73342          1312          1983         13961
    1: (312) - Cafe Bleu - The Style Council
    2: (299) - Sermon On The Rocks - Josh Ritter
    3: (276) - Head Over Heels - Cocteau Twins
@@ -177,12 +177,12 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  174: (116) - Mccartney - Paul McCartney
  175: (116) - One More Thing - Lime Garden
  176: (116) - Rough And Rowdy Ways - Bob Dylan
- 177: (115) - Lionheart - Kate Bush
- 178: (115) - Song - It'S Immaterial
- 179: (114) - I Don't Know - Bdrmm
- 180: (114) - Pet Sounds - 40Th Anniversary - The Beach Boys
- 181: (114) * Stop Making Sense - Talking Heads
- 182: (114) - The Resurrection Game - Emma Swift
+ 177: (116) - The Resurrection Game - Emma Swift
+ 178: (115) - Lionheart - Kate Bush
+ 179: (115) - Song - It'S Immaterial
+ 180: (114) - I Don't Know - Bdrmm
+ 181: (114) - Pet Sounds - 40Th Anniversary - The Beach Boys
+ 182: (114) * Stop Making Sense - Talking Heads
  183: (114) - UNCUT 2016-03 The Stars Are Out Tonight - Various
  184: (113) - Disintegration - The Cure
  185: (113) - Heaven, Or Someplace As Nice - Josh Ritter
@@ -391,49 +391,49 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  388: ( 69) * Remain In Light - Talking Heads
  389: ( 68) - Grotesque (After The Gramme) - The Fall
  390: ( 68) - My Love Is Cool - Wolf Alice
- 391: ( 68) - Stage - David Bowie
- 392: ( 68) * Station To Station - David Bowie
- 393: ( 68) - Surf - Roddy Frame
- 394: ( 68) - The Gouster - David Bowie
- 395: ( 68) - The Rolling Stones (Uk) - The Rolling Stones
- 396: ( 68) - This Is...The Bluebells - The Bluebells
- 397: ( 68) - Young In All The Wrong Ways - Sara Watkins
- 398: ( 67) - Nah=Poo - The Art Of Bluff - Wah!
- 399: ( 67) - Revolver - The Beatles
- 400: ( 67) - Sound And Vision - David Bowie
- 401: ( 67) - Such Ferocious Beauty - Cowboy Junkies
- 402: ( 67) - The Complete Budokan 1978 (Live) - Bob Dylan
- 403: ( 67) - The Complete Matrix Tapes #2 - The Velvet Underground
- 404: ( 66) - Alabama Song (International Version) - Allison Moorer
- 405: ( 66) * Architecture And Morality - Orchestral Manoeuvres in the Dark
- 406: ( 66) - Clara Libre - Altered Images
- 407: ( 66) - Ignorance - The Weather Station
- 408: ( 66) - In Your Room - Yazoo
- 409: ( 66) - Live Orchestral - 2018-10-06 Cd1 - Orchestral Manoeuvres in the Dark
- 410: ( 66) - Moisturizer - Wet Leg
- 411: ( 66) - The Pacific Age - Orchestral Manoeuvres in the Dark
- 412: ( 66) - Undercurrent - Sarah Jarosz
- 413: ( 65) - Autobahn - Kraftwerk
- 414: ( 65) - Cleaning Out The Ashtrays CD3 Dangerous Music - Lloyd Cole
- 415: ( 65) - Gaslighter - The Chicks
- 416: ( 65) - Gasoline Alley - Rod Stewart
- 417: ( 65) - Goodbye Yellow Brick Road - Elton John
- 418: ( 65) - Pacific Street - The Pale Fountains
- 419: ( 65) - Raise The Roof (Deluxe Edition) - Robert Plant
- 420: ( 65) - Under A Blood Red Sky - U2
- 421: ( 65) - Welcome To The Blackout (Live London '78) - David Bowie
- 422: ( 64) - Bolivia - Martin Stephenson
- 423: ( 64) - Demos 88-94 (In New York - Collected Recordings 1988-1996) - Lloyd Cole
- 424: ( 64) - Doctor Syntax - Edwyn Collins
- 425: ( 64) - Emotions And Math - Margaret Glaspy
- 426: ( 64) - Empires And Dance - Simple Minds
- 427: ( 64) - Equally Cursed And Blessed - Catatonia
- 428: ( 64) - Every Picture Tells A Story - Rod Stewart
- 429: ( 64) - Get Ready - New Order
- 430: ( 64) - In City And In Forest - Tower of Song
- 431: ( 64) - Lionheart - H.C. Mcentire
- 432: ( 64) - My Aim Is True - Elvis Costello
- 433: ( 64) - Perverted By Language - The Fall
+ 391: ( 68) - Perverted By Language - The Fall
+ 392: ( 68) - Stage - David Bowie
+ 393: ( 68) * Station To Station - David Bowie
+ 394: ( 68) - Surf - Roddy Frame
+ 395: ( 68) - The Gouster - David Bowie
+ 396: ( 68) - The Rolling Stones (Uk) - The Rolling Stones
+ 397: ( 68) - This Is...The Bluebells - The Bluebells
+ 398: ( 68) - Young In All The Wrong Ways - Sara Watkins
+ 399: ( 67) - Nah=Poo - The Art Of Bluff - Wah!
+ 400: ( 67) - Revolver - The Beatles
+ 401: ( 67) - Sound And Vision - David Bowie
+ 402: ( 67) - Such Ferocious Beauty - Cowboy Junkies
+ 403: ( 67) - The Complete Budokan 1978 (Live) - Bob Dylan
+ 404: ( 67) - The Complete Matrix Tapes #2 - The Velvet Underground
+ 405: ( 66) - Alabama Song (International Version) - Allison Moorer
+ 406: ( 66) * Architecture And Morality - Orchestral Manoeuvres in the Dark
+ 407: ( 66) - Clara Libre - Altered Images
+ 408: ( 66) - Ignorance - The Weather Station
+ 409: ( 66) - In Your Room - Yazoo
+ 410: ( 66) - Live Orchestral - 2018-10-06 Cd1 - Orchestral Manoeuvres in the Dark
+ 411: ( 66) - Moisturizer - Wet Leg
+ 412: ( 66) - The Pacific Age - Orchestral Manoeuvres in the Dark
+ 413: ( 66) - Undercurrent - Sarah Jarosz
+ 414: ( 65) - Autobahn - Kraftwerk
+ 415: ( 65) - Cleaning Out The Ashtrays CD3 Dangerous Music - Lloyd Cole
+ 416: ( 65) - Gaslighter - The Chicks
+ 417: ( 65) - Gasoline Alley - Rod Stewart
+ 418: ( 65) - Goodbye Yellow Brick Road - Elton John
+ 419: ( 65) - Pacific Street - The Pale Fountains
+ 420: ( 65) - Raise The Roof (Deluxe Edition) - Robert Plant
+ 421: ( 65) - Under A Blood Red Sky - U2
+ 422: ( 65) - Welcome To The Blackout (Live London '78) - David Bowie
+ 423: ( 64) - Bolivia - Martin Stephenson
+ 424: ( 64) - Demos 88-94 (In New York - Collected Recordings 1988-1996) - Lloyd Cole
+ 425: ( 64) - Doctor Syntax - Edwyn Collins
+ 426: ( 64) - Emotions And Math - Margaret Glaspy
+ 427: ( 64) - Empires And Dance - Simple Minds
+ 428: ( 64) - Equally Cursed And Blessed - Catatonia
+ 429: ( 64) - Every Picture Tells A Story - Rod Stewart
+ 430: ( 64) - Get Ready - New Order
+ 431: ( 64) - In City And In Forest - Tower of Song
+ 432: ( 64) - Lionheart - H.C. Mcentire
+ 433: ( 64) - My Aim Is True - Elvis Costello
  434: ( 64) - Punch The Clock - Elvis Costello & the Attractions
  435: ( 64) - Real Midnight - Birds of Chicago
  436: ( 64) - The Church & the Minidisc - Martin Stephenson
