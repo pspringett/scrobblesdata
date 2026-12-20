@@ -1,6 +1,6 @@
 Specified year (2026), specified month (12)
 Total Tracks Unique Artists Unique albums Unique Tracks
-     222            19            19           132
+     231            20            20           135
  1: (39) - U2
 
 
@@ -27,14 +27,14 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 
 
 
-
- 6: (12) - Cocteau Twins
- 7: (12) - English Teacher
-
-
+ 6: (13) - Sennen
+ 7: (12) - Cocteau Twins
+ 8: (12) - English Teacher
 
 
- 8: ( 7) - Sennen
+
+
+
  9: ( 6) - Echo & the Bunnymen
 10: ( 6) - Orchestral Manoeuvres in the Dark
 11: ( 6) - Spaceacre
@@ -45,5 +45,6 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 15: ( 4) - Whitelands
 16: ( 3) - Emma Swift
 17: ( 3) - Fenne Lily
-18: ( 3) - The Belair Lip Bombs
-19: ( 2) - Haircut 100
+18: ( 3) - Jt & the Clouds
+19: ( 3) - The Belair Lip Bombs
+20: ( 2) - Haircut 100
