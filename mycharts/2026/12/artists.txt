@@ -1,6 +1,6 @@
 Specified year (2026), specified month (12)
 Total Tracks Unique Artists Unique albums Unique Tracks
-     234            20            20           137
+     232            20            20           137
  1: (39) - U2
 
 
@@ -36,11 +36,11 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 
 
  9: ( 6) - Echo & the Bunnymen
-10: ( 6) - Jt & the Clouds
-11: ( 6) - Orchestral Manoeuvres in the Dark
-12: ( 6) - Spaceacre
+10: ( 6) - Orchestral Manoeuvres in the Dark
+11: ( 6) - Spaceacre
 
-13: ( 4) - Champion Trees
+12: ( 4) - Champion Trees
+13: ( 4) - Jt & the Clouds
 14: ( 4) - Vegas Water Taxi
 15: ( 4) - Westside Cowboy
 16: ( 4) - Whitelands
