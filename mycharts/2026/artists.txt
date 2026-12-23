@@ -1,6 +1,6 @@
 Specified year (2026)
 Total Tracks Unique Artists Unique albums Unique Tracks
-    3987           113           184          1667
+    3995           113           184          1669
   1: (181) - Creedence Clearwater Revival
 
 
@@ -170,16 +170,16 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  49: ( 29) - The Rolling Stones
 
  50: ( 27) - Roxy Music
- 51: ( 27) - Tift Merritt
+ 51: ( 27) - Sennen
+ 52: ( 27) - Tift Merritt
 
- 52: ( 25) - Angie Palmer
- 53: ( 25) - Chaparelle
- 54: ( 25) - English Teacher
- 55: ( 25) - Suzanne Vega
- 56: ( 25) - The Velvet Underground
- 57: ( 24) - Po' Girl
- 58: ( 23) - Fontaines D.C.
- 59: ( 23) - Sennen
+ 53: ( 25) - Angie Palmer
+ 54: ( 25) - Chaparelle
+ 55: ( 25) - English Teacher
+ 56: ( 25) - Suzanne Vega
+ 57: ( 25) - The Velvet Underground
+ 58: ( 24) - Po' Girl
+ 59: ( 23) - Fontaines D.C.
 
  60: ( 21) - Everything But the Girl
  61: ( 21) - Hayden
@@ -212,17 +212,16 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  86: ( 10) - UB40
  87: (  9) - Laura Marling
  88: (  9) - Tom Robinson Band
-
- 89: (  7) - Orange Juice
- 90: (  6) - Cowboy Junkies
- 91: (  5) - Chanel Beads
- 92: (  5) - It’S Immaterial
- 93: (  5) - The Waterboys
- 94: (  5) - The Zombies
- 95: (  5) - Wet Leg
- 96: (  4) - Altered Images
- 97: (  4) - Freakwater
- 98: (  4) - JT and the Clouds
+ 89: (  8) - JT and the Clouds
+ 90: (  7) - Orange Juice
+ 91: (  6) - Cowboy Junkies
+ 92: (  5) - Chanel Beads
+ 93: (  5) - It’S Immaterial
+ 94: (  5) - The Waterboys
+ 95: (  5) - The Zombies
+ 96: (  5) - Wet Leg
+ 97: (  4) - Altered Images
+ 98: (  4) - Freakwater
  99: (  3) - Patti Smith
 100: (  3) - Searows
 101: (  3) - The Linda Lindas
