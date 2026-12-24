@@ -1,6 +1,6 @@
 Since 2023
 Total Tracks Unique Artists Unique albums Unique Tracks
-    4010           113           184          1677
+    4005           113           184          1677
   1: (181) - Creedence Clearwater Revival
 
 
@@ -111,10 +111,11 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 
  19: ( 74) - Bob Dylan
 
- 20: ( 72) - JT Nero
- 21: ( 71) - Katherine Priddy
- 22: ( 70) - Orchestral Manoeuvres in the Dark
 
+ 20: ( 71) - Katherine Priddy
+ 21: ( 70) - Orchestral Manoeuvres in the Dark
+
+ 22: ( 68) - JT Nero
  23: ( 68) - The Bluebells
 
 
@@ -190,7 +191,8 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  66: ( 18) - Prefab Sprout
  67: ( 17) - Edwyn Collins
 
- 68: ( 15) - JT and the Clouds
+
+ 68: ( 14) - JT and the Clouds
  69: ( 14) - Talking Heads
  70: ( 14) - The Beatles
  71: ( 13) - Devine & Statton
