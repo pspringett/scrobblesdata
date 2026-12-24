@@ -1,6 +1,6 @@
 Specified year (2026)
 Total Tracks Unique Artists Unique albums Unique Tracks
-    3999           113           184          1675
+    4010           113           184          1677
   1: (181) - Creedence Clearwater Revival
 
 
@@ -111,15 +111,15 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 
  19: ( 74) - Bob Dylan
 
+ 20: ( 72) - JT Nero
+ 21: ( 71) - Katherine Priddy
+ 22: ( 70) - Orchestral Manoeuvres in the Dark
 
- 20: ( 71) - Katherine Priddy
- 21: ( 70) - Orchestral Manoeuvres in the Dark
-
- 22: ( 68) - The Bluebells
+ 23: ( 68) - The Bluebells
 
 
 
- 23: ( 64) - JT Nero
+
 
  24: ( 62) - Heavenly
  25: ( 62) - Nell Davies
@@ -190,16 +190,15 @@ Total Tracks Unique Artists Unique albums Unique Tracks
  66: ( 18) - Prefab Sprout
  67: ( 17) - Edwyn Collins
 
-
- 68: ( 14) - Talking Heads
- 69: ( 14) - The Beatles
- 70: ( 13) - Devine & Statton
- 71: ( 13) - Lloyd Cole and the Commotions
- 72: ( 13) - Robert Plant
- 73: ( 13) - The Cure
- 74: ( 12) - Cocteau Twins
- 75: ( 12) - Elvis Costello & the Attractions
- 76: ( 12) - JT and the Clouds
+ 68: ( 15) - JT and the Clouds
+ 69: ( 14) - Talking Heads
+ 70: ( 14) - The Beatles
+ 71: ( 13) - Devine & Statton
+ 72: ( 13) - Lloyd Cole and the Commotions
+ 73: ( 13) - Robert Plant
+ 74: ( 13) - The Cure
+ 75: ( 12) - Cocteau Twins
+ 76: ( 12) - Elvis Costello & the Attractions
  77: ( 12) - Scott Walker
  78: ( 11) - Bob Marley & the Wailers
  79: ( 11) - Brigitte Calls Me Baby
