@@ -1,7 +1,8 @@
 Specified year (2026), specified month (12)
 Total Tracks Unique Artists Unique albums Unique Tracks
-     299            24            24           167
- 1: (43) - U2
+     305            24            24           167
+ 1: (44) - U2
+
 
 
  2: (40) - Sennen
@@ -34,14 +35,13 @@ Total Tracks Unique Artists Unique albums Unique Tracks
 
  8: (12) - Cocteau Twins
  9: (12) - English Teacher
+10: (11) - Spaceacre
+11: (10) - Echo & the Bunnymen
 
-10: (10) - Echo & the Bunnymen
 
 
-
-11: ( 6) - David Bowie
-12: ( 6) - Orchestral Manoeuvres in the Dark
-13: ( 6) - Spaceacre
+12: ( 6) - David Bowie
+13: ( 6) - Orchestral Manoeuvres in the Dark
 14: ( 5) - Lime Garden
 15: ( 4) - Champion Trees
 16: ( 4) - JT Nero
